@@ -51,7 +51,7 @@ FEATURED PROJECTS
 CONNECT
 <div align="center">
 Open to Freelancing, collaboration, and data analytics Job opportunities.
-<a href="https://md-avesh-portfolio-pgzp.vercel.app/">databegnetwork.com</a>   |  
+<a href="https://md-avesh-portfolio-pgzp.vercel.app/">md_avesh_potfolio_website</a>   |  
 <a href="https://www.linkedin.com/in/md-avesh-9bb519378/">LinkedIn</a>   |  
 <a href="mailto:mdavesh.analytics@gmail.com">mdavesh.analytics@gmail.com</a>
 <br/><br/>
